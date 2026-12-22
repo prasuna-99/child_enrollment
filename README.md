@@ -2,6 +2,8 @@
 
 A responsive school website built using **React, JavaScript, and Tailwind CSS**. The website provides information about the school, its academic programs, gallery, and contact/enrollment options for parents.
 
+## 👀 Live Demo - https://child-enrollment-rlcid43hg-charlie-1680.vercel.app/
+
 ## ✨ Features
 
 - **Home Page** – Introduces the school and highlights its educational values.
